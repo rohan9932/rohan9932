@@ -1,6 +1,5 @@
 # Hi, I'm Rohan 👋
 
-## 👨‍💻 Who am I?
 I’m a second-year Computer Science student at **Ahsanullah University of Science and Technology (AUST)**.  
 I’m currently in my learning phase, focused on building strong fundamentals in software development and problem solving.
 
@@ -8,7 +7,7 @@ I enjoy learning how things work under the hood and steadily improving my skills
 
 ---
 
-## 🚧 What am I working on?
+## 🚧 Currently working on:
 - Learning **full-stack web development**
   - Frontend: **React**
   - Backend: **Django**
@@ -28,7 +27,7 @@ I enjoy learning how things work under the hood and steadily improving my skills
 
 ---
 
-## 🌐 How to reach me
+## 🌐 Socials
 - 💼 LinkedIn: [Rohan Rahim](https://www.linkedin.com/in/rohan-rahim-767326237/)
 - 🧠 LeetCode: [rohan9932](https://leetcode.com/u/rohan9932/)
 - 💻 GitHub: [rohan9932](https://github.com/rohan9932)
