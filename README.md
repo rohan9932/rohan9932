@@ -32,6 +32,3 @@ I enjoy learning how things work under the hood and steadily improving my skills
 - 🧠 LeetCode: [rohan9932](https://leetcode.com/u/rohan9932/)
 - 💻 GitHub: [rohan9932](https://github.com/rohan9932)
 
----
-
-⭐ *Currently focused on learning, practicing, and improving — one step at a time.*
