@@ -18,9 +18,9 @@ I enjoy learning how things work under the hood and steadily improving my skills
 ---
 
 ## 🛠️ Tools & Technologies I Use
-- **Languages:** Python, JavaScript, C/C++
-- **Frontend:** React(learning), HTML, CSS
-- **Backend:** Django(learning)
+- **Languages:** Python, JavaScript, TypeScript, C/C++
+- **Frontend:** React, NextJs(learning)
+- **Backend:** Django, Django-REST-Framework(learning)
 - **Databases:** MySQL, PostgreSQL (learning)
 - **Problem Solving:** LeetCode
 - **Tools:** Git, GitHub, VS Code
