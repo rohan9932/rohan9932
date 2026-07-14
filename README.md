@@ -20,15 +20,14 @@ I enjoy learning how things work under the hood and steadily improving my skills
 ## 🛠️ Tools & Technologies I Use
 - **Languages:** Python, JavaScript, TypeScript, C/C++
 - **Frontend:** React, NextJs(learning)
-- **Backend:** Django, Django-REST-Framework(learning)
-- **Databases:** MySQL, PostgreSQL (learning)
+- **Backend:** Django, Django-REST-Framework
+- **Databases:** MySQL, PostgreSQL
 - **Problem Solving:** LeetCode
 - **Tools:** Git, GitHub, VS Code
 
 ---
 
 ## 🌐 Socials
-- 💼 LinkedIn: [Rohan Rahim](https://www.linkedin.com/in/rohan-rahim-767326237/)
 - 🧠 LeetCode: [rohan9932](https://leetcode.com/u/rohan9932/)
 - 💻 GitHub: [rohan9932](https://github.com/rohan9932)
 
